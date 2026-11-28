@@ -45,3 +45,5 @@ justify-content: space-between;
  button {display: block;
  margin-top: 1rem;
  }
+
+ #prices li { color: #0b6e4f; font-weight: 700; }
